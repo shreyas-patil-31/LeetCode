@@ -17,8 +17,11 @@ public:
         delete cool;
     }
     ListNode* deleteDuplicates(ListNode* head) {
+        if(head==NULL){
+            return head;
+        }
         ListNode* temp = head;
-        while(temp!=NULL && temp->next!=NULL){
+        while(temp->next!=NULL){
             if(temp->val==temp->next->val){
                 Remove(temp);
             }else{
