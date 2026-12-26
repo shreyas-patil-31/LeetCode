@@ -30,6 +30,9 @@ public:
             ans += to_string(temp->val);
             temp = temp->next;
         }
-        return isPali(ans);
+        if(isPali(ans)){
+            return true;
+        }
+        return false;
     }
 };
